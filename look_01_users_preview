@@ -1,0 +1,5 @@
+Preview the first ten rows of the users table
+
+Select *
+FROM `bigquery-public-data.thelook_ecommerce.users`
+LIMIT 10;
